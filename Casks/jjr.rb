@@ -6,25 +6,25 @@ cask "jjr" do
     end
   end
 
-  version "0.12.1"
+  version "0.13.0"
 
   on_macos do
     on_arm do
-      sha256 "3112bb46c76a35c0190ad7ef35b4002c431c51970c881fe0ffa7c8b1b28cf6dd"
+      sha256 "f14b20d10b7f8441e9699bde77aeceb2254d37c89f02e1b5e50dbde98c5d87ef"
       url "https://github.com/madalinpopa/jjreview/releases/download/v#{version}/jjr_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "529973d3962aab0fb609cd5fa93151e58129b64e5b20f77a4c45c0947be19c48"
+      sha256 "9a67b65917518a46faa6529d851240fc20cf855b04c85eb9976515b72973e9d2"
       url "https://github.com/madalinpopa/jjreview/releases/download/v#{version}/jjr_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "5a2a9ec465d87f032c08d09ab0c2609e864ea7bf3b2aff0986f628fb2c14e48f"
+      sha256 "cf83ff3720c13ac1c8a1a2e1d0b5f9578e2e2b174e62fbb74a4771a4035873a7"
       url "https://github.com/madalinpopa/jjreview/releases/download/v#{version}/jjr_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "93a3590ab911d6ea01987621994289ddaf04b859950a19b95b57dbe958c56799"
+      sha256 "0cf0239621a519c95c0b9e784a5f6bf444bb24ab9e1bb3b29224612cf0e8d1ef"
       url "https://github.com/madalinpopa/jjreview/releases/download/v#{version}/jjr_#{version}_linux_amd64.tar.gz"
     end
   end
